@@ -1,0 +1,39 @@
+---
+# Base style
+BasedOnStyle: LLVM
+
+# Column and line breaking
+ColumnLimit: 120
+
+# Function declaration formatting
+BinPackArguments: false
+BinPackParameters: false
+AllowAllParametersOfDeclarationOnNextLine: false
+AlignAfterOpenBracket: BlockIndent
+IndentWidth: 2
+
+# Brace wrapping configuration
+BreakBeforeBraces: Allman
+
+# Additional formatting options
+AlignConsecutiveAssignments: false
+AlignConsecutiveDeclarations: false
+AlignOperands: DontAlign
+AllowShortBlocksOnASingleLine: Empty
+AllowShortFunctionsOnASingleLine: All  # Changed to allow short functions on single line
+AllowShortLambdasOnASingleLine: All
+AlwaysBreakAfterReturnType: None
+BreakBeforeBinaryOperators: None
+BreakConstructorInitializers: BeforeColon
+
+# Penalties
+PenaltyBreakAssignment: 100
+PenaltyBreakBeforeFirstCallParameter: 0
+PenaltyBreakComment: 100
+PenaltyBreakFirstLessLess: 100
+PenaltyBreakString: 100
+PenaltyExcessCharacter: 100
+PenaltyIndentedWhitespace: 5
+PenaltyReturnTypeOnItsOwnLine: 1000
+
+RemoveSemicolon: true
