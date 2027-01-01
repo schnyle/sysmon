@@ -13,4 +13,7 @@ set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 add_library(warning_properties INTERFACE)
 target_compile_options(warning_properties INTERFACE -Wall -Wextra -Wpedantic -Werror)
 
+enable_testing()
+
 add_subdirectory(src)
+add_subdirectory(tests)
