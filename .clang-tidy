@@ -9,10 +9,12 @@ Checks: >
   -modernize-use-trailing-return-type,
   -readability-identifier-length,
   -readability-magic-numbers,
-  -bugprone-easily-swappable-parameters
+  -bugprone-easily-swappable-parameters,
+  -bugprone-signed-bitwise,
 CheckOptions:
   - key: bugprone-unused-return-value.CheckedReturnTypes
     value: '::std::error_code;::std::error_condition;::std::errc;::std::expected;::std::optional'
   - key: readability-function-cognitive-complexity.IgnoreMacros
     value: true
 WarningsAsErrors: ''
+ExtraArgsBefore: ['-Wextra-semi-stmt']

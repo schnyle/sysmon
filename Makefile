@@ -1,10 +1,13 @@
 BUILD_DIR ?= build
 JOBS ?= $(shell nproc)
 
-.PHONY: setup format format-check tidy test
+.PHONY: setup build format format-check tidy test
 
 setup:
 	git config core.hooksPath .githooks
+
+build:
+	cmake --build build -j $(JOBS)
 
 format:
 	find src tests -name "*.[ch]pp" -exec clang-format -i {} +

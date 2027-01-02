@@ -3,3 +3,5 @@ Diagnostics:
   MissingIncludes: Strict
   Includes:
     AnalyzeAngledIncludes: true
+CompileFlags:
+  Add: [-Wextra-semi-stmt]
